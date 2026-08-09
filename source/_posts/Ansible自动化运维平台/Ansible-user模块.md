@@ -36,8 +36,15 @@ https://docs.ansible.com/ansible/latest/modules/user_module.html#user-module
 
 **不创建家目录**
 
+<!--
+说明(教程示例,非真实凭据):
+  - 明文密码为弱口令 "123",仅用于演示 user 模块语法
+  - $1$ 表示 MD5-crypt 哈希,生产环境应使用 sha-512 crypt($6$) 或更安全的方案
+  - 真实部署请使用 ansible-vault 加密或从密钥管理服务注入
+-->
 ```
 #密码必须是密文，所以先要把明文转换一下，生成md5密文
+#⚠️ 以下为教学示例(弱口令 123 的 MD5-crypt 哈希),非真实凭据
 [root@manage01 ~]# echo 123|openssl passwd -1 -stdin
 REDACTED-EXAMPLE-HASH
 [root@manage01 ~]# ansible -m user group1 -a 'name=sky password="REDACTED-EXAMPLE-HASH" state=present system=yes shell=/sbin/nologin generate_ssh_key=yes'
