@@ -1,0 +1,49 @@
+article:
+  type: tech # tech/story
+  #  auto_cover: true
+  auto_excerpt: 200
+  related_posts:
+    enable: true
+    title: 您可能感兴趣的文章
+  #menubar:
+  #  columns: 4 # 一行多少个
+  #  items: # 可按照自己需求增加，符合以下格式即可
+  #   - id: post # 页面中高亮的 menu_id
+  #     theme: '#1BCDFC' # 高亮时的颜色，仅 svg 中 fill="currentColor" 时有效
+  #     icon: solar:documents-bold-duotone # 支持 svg/img 标签，可以定义在 icons.yml 文件中，也支持外部图片的 URL
+  #     title: 博客 # 标题
+  #     url: / # 跳转链接，支持相对路径和绝对路径
+  # - id: wiki
+  #   theme: '#3DC550'
+  #   icon: solar:notebook-bookmark-bold-duotone
+  #   title: 文档
+  #   url: /wiki/
+  #   - id: explore
+  #     theme: '#FA6400'
+  #     icon: solar:planet-bold-duotone
+  #     title: 探索
+  #     url: /explore/
+  # - id: social
+  #   theme: '#F44336'
+  #   icon: solar:chat-square-like-bold-duotone
+  #   title: 社交
+  #   url: /friends/
+search:
+  service: local_search # local_search, todo...
+  local_search: # 在 front-matter 中设置 indexing:false 来避免被搜索索引
+    field: all # post, page, all
+    path: /search.json # 搜索文件存放位置
+    content: true # 是否搜索内容
+    codeblock: true # 是否搜索代码块（需要content: true)
+copycode:
+  enable: true
+  js: /js/plugins/copycode.js
+  default_text: 'Copy' # 按钮显示文字
+  success_text: 'Copied' # 复制成功信息
+footer:
+  content:  | # 支持 Markdown 格式
+    <span class="jinrishici-sentence"></span>
+    <script src="https://sdk.jinrishici.com/v2/browser/jinrishici.js" charset="utf-8"></script>
+    <span id="busuanzi_container_site_pv">本站总访问量<span id="busuanzi_value_site_pv"></span>次</span>
+    <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+    <div class="beian">ICP备案号：<a href="https://beian.miit.gov.cn/">鄂ICP备2024058232号</a></div>
