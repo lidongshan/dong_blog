@@ -17,3 +17,6 @@ __MACOSX/
 
 # Claude / AI tooling
 .claude/
+
+# Shell scripts (deploy / helper) — 不入版本库
+*.sh

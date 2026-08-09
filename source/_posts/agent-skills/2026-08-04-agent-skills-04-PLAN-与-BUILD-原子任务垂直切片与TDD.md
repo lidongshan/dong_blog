@@ -348,12 +348,12 @@ TDD 在 AI 协作里被跳过的频率高得离谱。SKILL.md 的反合理化表
 
 ```mermaid
 flowchart LR
-    P1["PLAN:<br/>拆任务 + 验收标准"] --> B1["BUILD:<br/>取一个原子任务"]
+    P1["PLAN<br/>拆任务 + 验收标准"] --> B1["BUILD<br/>取一个原子任务"]
     B1 --> B2["按垂直切片细化"]
-    B2 --> T1["TDD:<br/>RED 写失败测试"]
+    B2 --> T1["TDD<br/>RED 写失败测试"]
     T1 --> T2["GREEN 写最小实现"]
     T2 --> T3["REFACTOR 清理"]
-    T3 --> V1["VERIFY:<br/>跑测试 + 构建"]
+    T3 --> V1["VERIFY<br/>跑测试 + 构建"]
     V1 --> B3["切下一片<br/>或下一个原子任务"]
     B3 -.未完成。-> B2
     B3 -.本任务完成。-> P1
