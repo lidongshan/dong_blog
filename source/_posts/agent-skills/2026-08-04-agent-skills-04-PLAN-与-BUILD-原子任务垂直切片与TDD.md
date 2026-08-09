@@ -221,10 +221,6 @@ flowchart LR
     R["RED<br/>写一个失败的测试"] --> G["GREEN<br/>写最小代码让它通过"]
     G --> Ref["REFACTOR<br/>重构但保持绿"]
     Ref --> R
-
-    R -.失败.-> R
-    G -.通过.-> G
-    Ref -.通过.-> Ref
 ```
 
 但 SKILL.md 把每一步都写得很具体，避免 AI 把 TDD 做变形。

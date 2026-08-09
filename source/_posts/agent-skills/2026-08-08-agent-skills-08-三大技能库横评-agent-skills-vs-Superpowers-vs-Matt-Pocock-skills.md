@@ -41,20 +41,20 @@ comments: false # 设置 false 禁止评论
 
 ```mermaid
 flowchart LR
-    subgraph "agent-skills"
+    subgraph sg_agent["agent-skills"]
         A1["/spec<br/>先写规约"] --> A2["/plan<br/>拆原子任务"]
         A2 --> A3["/build<br/>增量切片"]
         A3 --> A4["/test<br/>验证"]
         A4 --> A5["/review<br/>代码评审"]
         A5 --> A6["/ship<br/>上线"]
     end
-    subgraph "Superpowers"
-        B1["brainstorming<br/>苏格拉底式提问"] --> B2["writing-plans<br/>写到'初级工程师能执行'"]
+    subgraph sg_super["Superpowers"]
+        B1["brainstorming<br/>苏格拉底式提问"] --> B2["writing-plans<br/>写到初级工程师能执行"]
         B2 --> B3["subagent-driven<br/>每个任务一个 subagent"]
         B3 --> B4["task-reviewer<br/>spec 合规 + 代码质量"]
         B4 --> B5["branch-review<br/>最终模型评审"]
     end
-    subgraph "Matt Pocock"
+    subgraph sg_matt["Matt Pocock"]
         C1["/grill-me<br/>一次一问"] --> C2["/to-prd<br/>写成 PRD"]
         C2 --> C3["/tdd<br/>seam-based TDD"]
         C3 --> C4["/diagnosing-bugs<br/>分诊式调试"]

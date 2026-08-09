@@ -21,7 +21,7 @@ comments: false # 设置 false 禁止评论
 每篇都聚焦在一个具体问题上，下面这张图把九篇文章按主题串起来：
 
 ```mermaid
-graph LR
+flowchart LR
     A["Day1<br/>开篇<br/>六阶段全景"] --> B["Day2<br/>DEFINE<br/>需求想清楚"]
     A --> C["Day3<br/>反合理化<br/>堵住偷懒借口"]
     B --> D["Day4<br/>PLAN+BUILD<br/>切片与TDD"]

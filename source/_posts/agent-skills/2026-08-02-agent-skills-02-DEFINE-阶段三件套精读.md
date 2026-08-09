@@ -95,8 +95,8 @@ flowchart LR
 
 ```mermaid
 flowchart TB
-    S1["1. 目标与非目标<br/>Goals & Non-goals"] --> S2["2. 结构与边界<br/>Structure"]
-    S2 --> S3["3. 测试与边界<br/>Tests & Edge cases"]
+    S1["1. 目标与非目标<br/>Goals &amp; Non-goals"] --> S2["2. 结构与边界<br/>Structure"]
+    S2 --> S3["3. 测试与边界<br/>Tests &amp; Edge cases"]
     S3 --> S4["4. 完成定义<br/>Definition of Done"]
     S4 -->|未通过| S1
 ```
