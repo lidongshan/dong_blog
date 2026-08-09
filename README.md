@@ -1,6 +1,6 @@
 # dong_blog
 
-个人技术博客源码。基于 Hexo + stellar 主题，部署在阿里云 ECS 上跑 Nginx。
+个人技术博客源码。基于 Hexo + stellar 主题。
 
 ## 内容范围
 
@@ -29,81 +29,6 @@
 - **mermaid** —— 文章内的流程图、时序图、状态图渲染
 - **Node.js** —— 构建与依赖管理
 
-## 本地开发
-
-### 1. 安装依赖
-
-```bash
-npm install
-```
-
-### 2. 写新文章
-
-```bash
-npx hexo new "文章标题"
-```
-
-或在 `source/_posts/<分类>/` 下手动创建 Markdown 文件。
-
-### 3. 本地预览
-
-```bash
-npx hexo server
-```
-
-默认监听 `http://localhost:4000`，文件改动会自动热更新。
-
-### 4. 构建
-
-```bash
-npx hexo clean && npx hexo generate
-```
-
-输出在 `public/` 目录。
-
-## 写作约定
-
-### 文件命名
-
-新文章使用 `YYYY-MM-DD-title.md` 格式（Hexo 默认约定），便于按时间归档。
-
-### Frontmatter
-
-```yaml
----
-title: 文章标题
-date: 2026-08-01 09:00:00
-tags: [标签1, 标签2]
-categories: [分类名]
-comments: false
----
-```
-
-### 摘要
-
-文章开头紧跟 `<!--more-->`，作为首页列表的摘要分隔。
-
-### 配图
-
-文章里的示意图统一用 mermaid 代码块，hexo-filter-mermaid-diagrams 会在构建时渲染：
-
-````
-```mermaid
-flowchart LR
-    A --> B
-```
-````
-
-## 部署
-
-仓库根目录的 `deploy.sh` 是部署入口。脚本流程：
-
-1. `git pull` 拉取最新源码
-2. `npm install` 同步依赖（如有变化）
-3. `hexo clean && hexo generate` 构建站点
-4. 拷贝 `public/` 到 nginx 静态文件目录
-
-部署脚本设计为在服务器端运行（仓库 clone 在 `/root/blog`），而不是本地 rsync 推送。本地开发流程是：写文章 → `git push` 到 GitHub → 服务器跑 `deploy.sh` 拉取并重新部署。
 
 ## 目录结构
 
