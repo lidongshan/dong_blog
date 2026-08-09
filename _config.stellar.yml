@@ -47,7 +47,7 @@ plugins:
   mermaid:
     enable: true
     style_optimization: false
-    js: https://gcore.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js
+    js: https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js
     # Available themes: default | dark | forest | neutral
     theme: default
 footer:
