@@ -40,6 +40,16 @@ copycode:
   js: /js/plugins/copycode.js
   default_text: 'Copy' # 按钮显示文字
   success_text: 'Copied' # 复制成功信息
+plugins:
+  # flowchart / sequence / gantt / class / state 等图,需要安装 hexo-filter-mermaid-diagrams
+  # 全局开启后,所有含 ```mermaid 代码块的文章都会被浏览器端渲染
+  # 如果只想部分文章开启,把这里的 enable 设为 false,然后在文章 front-matter 加 mermaid: true
+  mermaid:
+    enable: true
+    style_optimization: false
+    js: https://gcore.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js
+    # Available themes: default | dark | forest | neutral
+    theme: default
 footer:
   content:  | # 支持 Markdown 格式
     <span class="jinrishici-sentence"></span>
